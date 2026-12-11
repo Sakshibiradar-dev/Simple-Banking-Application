@@ -11,6 +11,3 @@ Small Python practice script I built in Google Colab to test basic banking opera
 ## How I ran it
 Opened `simple_banking_app.ipynb` in Google Colab, ran the cell, and typed menu choices (`1`–`5`) in the prompt.
 
-## Things I noticed / might add later
-- Right now data resets when the notebook stops running, so saving to a `.csv` file would be a good next step.
-- Need to handle non-number inputs cleanly if someone types text instead of an amount.
